@@ -12,7 +12,7 @@
 
 # Hearth
 
-**Bellwright** has no dedicated server. Its multiplayer is co-op for up to four people, hosted from one player's copy of the game. Hearth adds a Bellwright dedicated server. Players join it by IP with the Hearth app.
+Hearth adds a **Bellwright** dedicated server. Players join it by IP with the Hearth app.
 
 Every player needs the Hearth app to join.
 
